@@ -1,7 +1,6 @@
 package com.mimo.backend.model;
 
 import jakarta.persistence.Column;
-import jakarta.persistence.Embedded;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -31,30 +30,18 @@ public class Persona {
     @Column(name = "apellido2", length = 100)
     private String apellido2;      // opcional: en la tabla permite NULL
 
-    @Column(name = "dni", nullable = false, length = 20, unique = true)
-    private String dni;
-
     @Column(name = "email", nullable = false, length = 254, unique = true)
     private String email;
 
     @Column(name = "fecha_nacimiento", nullable = false)
-    private LocalDate fechaNacimiento;        // solo fecha (sin hora)
+    private LocalDate fechaNacimiento;        // solo fecha (sin hora); la BBDD exige ser mayor de edad
 
     @CreationTimestamp
     @Column(name = "fecha_alta_cuenta", nullable = false, updatable = false)
-    private LocalDateTime fechaAltaCuenta;    // La rellena Hibernate al guardar (@CreationTimestamp), no hay que rellenarla
-
-    @Column(name = "telefono1", nullable = false, length = 20)
-    private String telefono1;
-
-    @Column(name = "telefono2", length = 20)
-    private String telefono2;      // opcional
+    private LocalDateTime fechaAltaCuenta;    // La rellena Hibernate al guardar (@CreationTimestamp). Es también la fecha en que acepta los datos.
 
     @Column(name = "password_hash", nullable = false, length = 255)
     private String passwordHash;
-
-    @Embedded
-    private Direccion direccion;
 
     public Persona() {
     }
@@ -91,14 +78,6 @@ public class Persona {
         this.apellido2 = apellido2;
     }
 
-    public String getDni() {
-        return dni;
-    }
-
-    public void setDni(String dni) {
-        this.dni = dni;
-    }
-
     public String getEmail() {
         return email;
     }
@@ -123,35 +102,11 @@ public class Persona {
         this.fechaAltaCuenta = fechaAltaCuenta;
     }
 
-    public String getTelefono1() {
-        return telefono1;
-    }
-
-    public void setTelefono1(String telefono1) {
-        this.telefono1 = telefono1;
-    }
-
-    public String getTelefono2() {
-        return telefono2;
-    }
-
-    public void setTelefono2(String telefono2) {
-        this.telefono2 = telefono2;
-    }
-
     public String getPasswordHash() {
         return passwordHash;
     }
 
     public void setPasswordHash(String passwordHash) {
         this.passwordHash = passwordHash;
-    }
-
-    public Direccion getDireccion() {
-        return direccion;
-    }
-
-    public void setDireccion(Direccion direccion) {
-        this.direccion = direccion;
     }
 }

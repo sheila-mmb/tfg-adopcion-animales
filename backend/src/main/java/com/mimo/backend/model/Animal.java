@@ -16,10 +16,14 @@ import jakarta.persistence.Inheritance;
 import jakarta.persistence.InheritanceType;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.OneToMany;
+import jakarta.persistence.OrderBy;
 import jakarta.persistence.Table;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "animal")
@@ -34,7 +38,7 @@ public abstract class Animal {
     @Column(name = "nombre", nullable = false, length = 100)
     private String nombre;
 
-    @Column(name = "fecha_nacimiento", nullable = false)
+    @Column(name = "fecha_nacimiento")
     private LocalDate fechaNacimiento;
 
     @Enumerated(EnumType.STRING)
@@ -83,9 +87,12 @@ public abstract class Animal {
     @Column(name = "fecha_sincronizacion")
     private LocalDateTime fechaSincronizacion; // Puede ser null (aún no sincronizado)
 
-    @Column(name = "foto_url", nullable = false, length = 500)
-    private String fotoUrl;
-    // Guardo la URL de la foto, no la imagen en sí.
+    // Las fotos están en IMAGEN_ANIMAL (la de orden 1 es la portada).
+    @OneToMany(mappedBy = "animal", fetch = FetchType.LAZY)
+    @OrderBy("orden ASC")
+    private List<ImagenAnimal> imagenes = new ArrayList<>();
+    // Solo lectura desde aquí: las imágenes se crean/guardan con ImagenAnimalRepository.
+    // Sin cascade a propósito (el borrado lo hace la BBDD con ON DELETE CASCADE).
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_centro_adopcion", nullable = false)
@@ -208,12 +215,8 @@ public abstract class Animal {
         this.idReferenciaSalesforce = idReferenciaSalesforce;
     }
 
-    public String getFotoUrl() {
-        return fotoUrl;
-    }
-
-    public void setFotoUrl(String fotoUrl) {
-        this.fotoUrl = fotoUrl;
+    public List<ImagenAnimal> getImagenes() {
+        return imagenes;
     }
 
     public LocalDateTime getFechaSincronizacion() {

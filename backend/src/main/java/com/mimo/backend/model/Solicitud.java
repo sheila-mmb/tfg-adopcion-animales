@@ -1,5 +1,6 @@
 package com.mimo.backend.model;
 
+import com.mimo.backend.model.enums.DisponibilidadAcogida;
 import com.mimo.backend.model.enums.EstadoSolicitud;
 import com.mimo.backend.model.enums.TipoTramite;
 
@@ -54,11 +55,16 @@ public class Solicitud {
     @Column(name = "motivos_compatibilidad", nullable = false, columnDefinition = "TEXT")
     private String motivosCompatibilidad;
 
+    @Enumerated(EnumType.STRING)
+    @Column(name = "disponibilidad_acogida", length = 40)
+    private DisponibilidadAcogida disponibilidadAcogida;
+    // Solo para ACOGIDA (obligatoria); para ADOPCION es null. Lo exige un CHECK de la tabla.
+
     @Column(name = "id_referencia_salesforce", length = 18, unique = true)
     private String idReferenciaSalesforce;      // Puede ser null
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "estado_solicitud", nullable = false, length = 10)
+    @Column(name = "estado_solicitud", nullable = false, length = 20)
     private EstadoSolicitud estadoSolicitud = EstadoSolicitud.PENDIENTE;    // Empieza en PENDIENTE
     // Lo inicializo aquí porque Hibernate manda null si no hay valor y la columna es NOT NULL.
 
@@ -122,6 +128,14 @@ public class Solicitud {
 
     public void setMotivosCompatibilidad(String motivosCompatibilidad) {
         this.motivosCompatibilidad = motivosCompatibilidad;
+    }
+
+    public DisponibilidadAcogida getDisponibilidadAcogida() {
+        return disponibilidadAcogida;
+    }
+
+    public void setDisponibilidadAcogida(DisponibilidadAcogida disponibilidadAcogida) {
+        this.disponibilidadAcogida = disponibilidadAcogida;
     }
 
     public String getIdReferenciaSalesforce() {

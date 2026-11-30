@@ -3,6 +3,7 @@ package com.mimo.backend.model;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 
+// Ahora la usan Solicitante y CentroAdopcion (Persona ya no tiene dirección). Sin coordenadas.
 @Embeddable
 public class Direccion {
 
@@ -12,7 +13,7 @@ public class Direccion {
     @Column(name = "numero", nullable = false, length = 10)
     private String numero;
 
-    @Column(name = "codigo_postal", nullable = false, length = 10)
+    @Column(name = "codigo_postal", nullable = false, length = 5)   // 5 dígitos
     private String codigoPostal;
 
     @Column(name = "poblacion", nullable = false, length = 100)
