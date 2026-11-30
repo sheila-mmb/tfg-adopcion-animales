@@ -107,9 +107,5 @@
             <fullName>Conejo</fullName>
             <default>false</default>
         </values>
-        <values>
-            <fullName>Reptil</fullName>
-            <default>false</default>
-        </values>
     </picklistValues>
 </RecordType>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disponibilidad_de_acogida__c</fullName>
+    <label>Disponibilidad de acogida</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Menos de 2 semanas</fullName>
+                <default>false</default>
+                <label>Menos de 2 semanas</label>
+            </value>
+            <value>
+                <fullName>De 2 a 4 semanas</fullName>
+                <default>false</default>
+                <label>De 2 a 4 semanas</label>
+            </value>
+            <value>
+                <fullName>De 1 a 2 meses</fullName>
+                <default>false</default>
+                <label>De 1 a 2 meses</label>
+            </value>
+            <value>
+                <fullName>Más de 2 meses</fullName>
+                <default>false</default>
+                <label>Más de 2 meses</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

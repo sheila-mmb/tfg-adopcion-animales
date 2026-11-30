@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Horas_solo_al_dia__c</fullName>
+    <label>Horas solo al día</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Menos de 4 horas</fullName>
+                <default>false</default>
+                <label>Menos de 4 horas</label>
+            </value>
+            <value>
+                <fullName>De 4 a 8 horas</fullName>
+                <default>false</default>
+                <label>De 4 a 8 horas</label>
+            </value>
+            <value>
+                <fullName>De 8 a 12 horas</fullName>
+                <default>false</default>
+                <label>De 8 a 12 horas</label>
+            </value>
+            <value>
+                <fullName>Más de 12 horas</fullName>
+                <default>false</default>
+                <label>Más de 12 horas</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

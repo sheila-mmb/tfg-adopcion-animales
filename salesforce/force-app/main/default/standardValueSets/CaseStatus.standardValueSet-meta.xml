@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Pendiente</fullName>
+        <default>true</default>
+        <label>Pendiente</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Aceptado</fullName>
+        <default>false</default>
+        <label>Aceptado</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Denegado</fullName>
+        <default>false</default>
+        <label>Denegado</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Preseleccionado</fullName>
+        <default>false</default>
+        <label>Preseleccionado</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Cancelado</fullName>
+        <default>false</default>
+        <label>Cancelado</label>
+        <closed>true</closed>
+    </standardValue>
+</StandardValueSet>

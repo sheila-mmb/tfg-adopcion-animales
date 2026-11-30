@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Orden_minimo_uno</fullName>
+    <active>true</active>
+    <errorConditionFormula>Orden__c &lt; 1</errorConditionFormula>
+    <errorDisplayField>Orden__c</errorDisplayField>
+    <errorMessage>El orden debe ser 1 o mayor (1 es la portada).</errorMessage>
+</ValidationRule>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zonas_verdes_cerca__c</fullName>
+    <label>Zonas verdes cerca</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>A menos de 10 min andando</fullName>
+                <default>false</default>
+                <label>A menos de 10 min andando</label>
+            </value>
+            <value>
+                <fullName>A más de 10 min andando</fullName>
+                <default>false</default>
+                <label>A más de 10 min andando</label>
+            </value>
+            <value>
+                <fullName>No hay zonas verdes</fullName>
+                <default>false</default>
+                <label>No hay zonas verdes</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
