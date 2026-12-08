@@ -10,7 +10,7 @@ sanitario de forma profesional.
 
 ## Tecnologías
 - **Frontend:** Vue.js + Quasar
-- **Backend:** Java 17 (Spring Boot) — en desarrollo
+- **Backend:** Java 21 (Spring Boot 4) — en desarrollo
 - **Base de datos:** PostgreSQL
 - **Gestión (CRM):** Salesforce Service Cloud — en desarrollo
 - **Comunicación:** API REST
