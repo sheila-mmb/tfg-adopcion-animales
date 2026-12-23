@@ -35,28 +35,30 @@ function Onboarding2Page() {
     <main className="onboarding">
       <OnboardingHeader titulo="¿A quién estás buscando?" volverA="/" />
 
-      <div className="onboarding__opciones">
-        {opciones.map((opcion) => (
-          <AnimalCard
-            key={opcion.valor}
-            texto={opcion.texto}
-            imagen={opcion.imagen}
-            ancha={opcion.ancha}
-            marcada={elegidas.includes(opcion.valor)}
-            onClick={() => marcar(opcion.valor)}
-          />
-        ))}
-      </div>
+      <div className="onboarding__contenido">
+        <div className="onboarding__opciones">
+          {opciones.map((opcion) => (
+            <AnimalCard
+              key={opcion.valor}
+              texto={opcion.texto}
+              imagen={opcion.imagen}
+              ancha={opcion.ancha}
+              marcada={elegidas.includes(opcion.valor)}
+              onClick={() => marcar(opcion.valor)}
+            />
+          ))}
+        </div>
 
-      <p className="onboarding__ayuda" role="status">
-        {elegidas.length === 0 && 'Elige al menos una opción para continuar.'}
-      </p>
-      <MimoBtn
-        label="Continuar"
-        variant={elegidas.length === 0 ? 'disabled' : 'primary'}
-        onClick={continuar}
-      />
-      <OnboardingDots current={1} />
+        <p className="onboarding__ayuda" role="status">
+          {elegidas.length === 0 && 'Elige al menos una opción para continuar.'}
+        </p>
+        <MimoBtn
+          label="Continuar"
+          variant={elegidas.length === 0 ? 'disabled' : 'primary'}
+          onClick={continuar}
+        />
+        <OnboardingDots current={1} />
+      </div>
     </main>
   )
 }

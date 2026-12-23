@@ -7,6 +7,14 @@
   padding-bottom: 4dvh;
 }
 
+.onboarding__contenido {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
 .onboarding__opciones {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -57,18 +65,77 @@
 }
 
 @media (orientation: landscape) {
+  .onboarding {
+    flex-direction: row;
+    align-items: stretch;
+    padding-bottom: 0;
+  }
+
+  .onboarding .cabecera {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    padding: 1.25rem;
+    border-radius: 0 2.5rem 2.5rem 0;
+  }
+
+  .onboarding .cabecera__titulo {
+    max-width: 14rem;
+  }
+
+  .onboarding__contenido {
+    justify-content: center;
+    width: 60%;
+    padding: 1dvh 1rem;
+  }
+
   .onboarding__opciones {
-    grid-template-columns: repeat(3, 1fr);
-    max-width: 44rem;
+    max-width: 30rem;
+    margin: 0 0 2dvh;
+  }
+
+  .onboarding .tarjeta--ancha {
+    grid-column: 1 / -1;
+  }
+
+  .onboarding .tarjeta__imagen {
+    height: 20dvh;
+  }
+
+  .onboarding__ayuda {
+    margin: 0 0 0.5rem;
+    padding: 0;
+  }
+
+  .onboarding .mimo-btn {
+    margin-top: 0;
   }
 }
 
-@media (orientation: landscape) and (max-height: 37.5rem) {
-  .onboarding .dots {
-    margin-top: 0.75rem;
+@media (orientation: landscape) and (min-width: 62.5rem) {
+  .onboarding .cabecera__titulo {
+    max-width: 18rem;
+    font-size: 2rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 30rem) {
+  .onboarding__opciones {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 26rem;
+  }
+
+  .onboarding .tarjeta--ancha {
+    grid-column: auto;
   }
 
   .onboarding .tarjeta__imagen {
     height: 22dvh;
+  }
+
+  .onboarding .dots {
+    margin-top: 0.75rem;
   }
 }
