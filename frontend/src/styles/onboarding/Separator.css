@@ -1,0 +1,20 @@
+.separador {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 20rem;
+  color: #a1857f;
+}
+
+.separador::before,
+.separador::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid #d9c9c5;
+}
+
+.separador__icono {
+  width: 1.5rem;
+  height: 1.5rem;
+}

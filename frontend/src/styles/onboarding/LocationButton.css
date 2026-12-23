@@ -1,0 +1,71 @@
+.ubicacion-actual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ubicacion-actual__boton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 17.25rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 1.25rem;
+  background: #c8374a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 0.125rem 0 #8f2536, 0 0.375rem 0.75rem rgba(143, 37, 54, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (hover: hover) {
+  .ubicacion-actual__boton:hover:not(:disabled) {
+    transform: scale(1.03);
+    box-shadow: 0 0.1875rem 0 #8f2536, 0 0.5rem 1rem rgba(143, 37, 54, 0.35);
+  }
+}
+
+.ubicacion-actual__boton:active:not(:disabled) {
+  transform: scale(0.97) translateY(0.125rem);
+  box-shadow: 0 0 0 #8f2536, 0 0.125rem 0.375rem rgba(143, 37, 54, 0.3);
+}
+
+.ubicacion-actual__boton:disabled {
+  cursor: wait;
+}
+
+.ubicacion-actual__icono {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.ubicacion-actual__icono--girando {
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ubicacion-actual__boton {
+    transition: none;
+  }
+
+  .ubicacion-actual__icono--girando {
+    animation-duration: 3s;
+  }
+}
+
+.ubicacion-actual__credito {
+  font-size: 0.75rem;
+  color: #656363;
+}

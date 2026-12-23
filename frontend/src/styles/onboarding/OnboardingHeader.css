@@ -1,0 +1,36 @@
+.cabecera {
+  position: relative;
+  width: 100%;
+  padding: 6dvh 1.25rem 5dvh;
+  background: #fde9e1;
+  border-radius: 0 0 50% 50% / 0 0 2.5rem 2.5rem;
+}
+
+.cabecera--con-volver {
+  padding-top: 4rem;
+}
+
+.cabecera__titulo {
+  margin: 0;
+  color: #333;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.cabecera__imagen {
+  height: 12dvh;
+  margin-bottom: 1dvh;
+}
+
+@media (min-width: 37.5rem) and (min-height: 37.5rem) {
+  .cabecera__titulo {
+    font-size: 1.75rem;
+  }
+}
+
+@media (orientation: landscape) {
+  .cabecera--con-volver {
+    padding: 1rem 4rem 2dvh;
+  }
+}

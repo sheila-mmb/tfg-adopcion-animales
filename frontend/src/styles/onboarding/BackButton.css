@@ -1,0 +1,40 @@
+.volver {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #333;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (hover: hover) {
+  .volver:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.2);
+  }
+}
+
+.volver:active {
+  transform: scale(0.92);
+}
+
+.volver__icono {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .volver {
+    transition: none;
+  }
+}

@@ -1,0 +1,43 @@
+.mimo-btn {
+  width: 17.25rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 1.5rem;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mimo-btn--primary {
+  background: linear-gradient(0deg, #cf3a4f, #b83247);
+  box-shadow: 0 0.1875rem 0 #8f2536, 0 0.5rem 1rem rgba(143, 37, 54, 0.3);
+}
+
+.mimo-btn--disabled {
+  background: #e6e1df;
+  color: #5f5a5a;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (hover: hover) {
+  .mimo-btn--primary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0.25rem 0 #8f2536, 0 0.75rem 1.25rem rgba(143, 37, 54, 0.35);
+  }
+}
+
+.mimo-btn--primary:active {
+  transform: scale(0.97) translateY(0.125rem);
+  box-shadow: 0 0.0625rem 0 #8f2536, 0 0.25rem 0.5rem rgba(143, 37, 54, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mimo-btn {
+    transition: none;
+  }
+}

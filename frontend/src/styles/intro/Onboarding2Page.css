@@ -1,0 +1,74 @@
+.onboarding {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 4dvh;
+}
+
+.onboarding__opciones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  width: 100%;
+  max-width: 22rem;
+  padding: 0 1.25rem;
+  margin: 3dvh 0;
+}
+
+.onboarding .mimo-btn {
+  margin-top: auto;
+}
+
+.onboarding__ayuda {
+  min-height: 1.5rem;
+  margin: auto 0 0.75rem;
+  padding: 0 1rem;
+  color: #656363;
+  font-size: 1rem;
+  text-wrap: balance;
+}
+
+.onboarding__ayuda + .mimo-btn {
+  margin-top: 0;
+}
+
+@media (orientation: portrait) and (max-height: 48rem) {
+  .onboarding .cabecera--con-volver {
+    padding-top: 3.75rem;
+    padding-bottom: 3.5dvh;
+  }
+
+  .onboarding__opciones {
+    margin: 2dvh 0;
+  }
+
+  .onboarding .tarjeta__imagen {
+    height: 13dvh;
+  }
+}
+
+@media (min-width: 37.5rem) and (min-height: 37.5rem) {
+  .onboarding__opciones {
+    max-width: 34rem;
+    margin-top: 5dvh;
+  }
+}
+
+@media (orientation: landscape) {
+  .onboarding__opciones {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 44rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 37.5rem) {
+  .onboarding .dots {
+    margin-top: 0.75rem;
+  }
+
+  .onboarding .tarjeta__imagen {
+    height: 22dvh;
+  }
+}

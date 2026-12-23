@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff5f1;
+  color: #656363;
+  font-family: 'Poppins', sans-serif;
+}
+
+button:focus-visible {
+  outline: 3px solid #b83247;
+  outline-offset: 3px;
+}
+
+@media (min-width: 62.5rem) and (min-height: 37.5rem) {
+  html {
+    font-size: 125%;
+  }
+}

@@ -1,0 +1,17 @@
+.dots {
+  display: flex;
+  gap: 0.5625rem;
+  margin-top: 1.25rem;
+}
+
+.dots__item {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 0.5rem;
+  background: #d9d9d9;
+}
+
+.dots__item--activo {
+  width: 1.5625rem;
+  background: #ff8e8e;
+}
